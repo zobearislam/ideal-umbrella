@@ -2,13 +2,18 @@
 
 This file tracks major content additions. See CHANGELOG.md for the full version history.
 
-## Current status (v2.1+)
+## Current status (v2.2+)
 
-- Resources: 855+
-- Ship types: 362+
-- Factions: 253+
-- Mission templates: 552+
+- Resources: 975+
+- Ship types: 417+
+- Factions: 288+
+- Mission templates: 642+
 - Star systems: expanded network in js/core/universe.js
+
+## v2.2 Absolute Beyond Beyond Beyond Beyond Beyond Beyond / Source of Source of Source of Source of Source of Source of Source Expansion
+- Added expansion_v22.js: 120+ resources, 55 ships, 35 factions, 90 missions
+- Content reaches absolute-beyond-beyond-beyond-beyond-beyond-beyond / source-of-source-of-source-of-source-of-source-of-source-of-sources / meta-meta-meta-meta-meta-absolute-beyond tier
+- Total resources now 975+, ships 417+, factions 288+, missions 642+
 
 ## v2.1 Absolute Beyond Beyond Beyond Beyond Beyond / Source of Source of Source of Source of Source of Source Expansion
 - Added expansion_v21.js: 85+ resources, 42 ships, 28 factions, 65 missions
@@ -21,7 +26,7 @@ This file tracks major content additions. See CHANGELOG.md for the full version 
 - Total resources now 770+, ships 320+, factions 225+, missions 487+
 
 
-Expansions are loaded via js/data/expansion_v07.js through expansion_v21.js on the main pages (simulator, missions, transport).
+Expansions are loaded via js/data/expansion_v07.js through expansion_v22.js on the main pages (simulator, missions, transport).
 
 ## v1.9 Absolute Beyond Beyond Beyond / Source of Source of Source of Source Expansion
 - Added expansion_v19.js: 50+ resources, 10 ships, 4 factions, 3 missions (core set; expandable)
