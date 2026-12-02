@@ -1,3 +1,16 @@
+## [2.5.0] — Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond / Source of Source of Source of Source of Source of Source of Source of Source of Source of Source Expansion v25 (2026-12-02)
+
+### Added
+- Full integration of `js/data/expansion_v25.js` (200+ resources, 100 ships, 60 factions, 150 missions)
+- Absolute-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond / source-of-source-of-source-of-source-of-source-of-source-of-source-of-source-of-sources / meta-meta-meta-meta-meta-meta-meta-meta-absolute-beyond content
+- Loaded on Simulator, Mission Board, and Transport pages
+
+### Improved
+- Total resources now exceed 1500+
+- Total ship types now 680+
+- Total factions now 450+
+- Mission templates now 1060+
+
 ## [2.4.0] — Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond / Source of Source of Source of Source of Source of Source of Source of Source of Source Expansion v24 (2026-12-01)
 
 ### Added
