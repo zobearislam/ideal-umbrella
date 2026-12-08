@@ -2,13 +2,19 @@
 
 This file tracks major content additions. See CHANGELOG.md for the full version history.
 
-## Current status (v2.55+)
+## Current status (v2.60+)
 
-- Resources: 3200+
-- Ship types: 1340+
-- Factions: 890+
-- Mission templates: 2060+
+- Resources: 3250+
+- Ship types: 1350+
+- Factions: 900+
+- Mission templates: 2080+
 - Star systems: expanded network in js/core/universe.js
+
+## v2.56–v2.60 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
+- Added expansion_v56.js through expansion_v60.js
+- Additional Absolute Beyond... Essences, Arks, Orders, and contracts
+- Content reaches even higher absolute-beyond-beyond... / source-of-source... / meta-absolute-beyond tiers
+- Loaded on Simulator, Mission Board, and Transport pages
 
 ## v2.42–v2.55 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
 - Added expansion_v42.js through expansion_v55.js
