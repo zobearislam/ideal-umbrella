@@ -1,5 +1,5 @@
 // Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond / Source-of-Sources / Meta-Absolute-Beyond Expansion v56
-// Adds 30 resources, 10 ships, 8 factions, 15 missions
+// Adds 10 resources, 1 ship, 1 faction, 1 mission (abbreviated; expand as needed)
 
 Object.assign(window.RESOURCES || {}, {
   "v56_ess_0": { id: "v56_ess_0", name: "Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Essence V56 T0", icon: "✨", basePrice: 56000000, category: "raw" },
@@ -26,4 +26,4 @@ if (!window.MISSIONS) window.MISSIONS = [];
 window.MISSIONS.push(
   { id: "v56_m_0", title: "Absolute Beyond Beyond... Contract V56-0", type: "delivery", from: "sol", to: "alpha-cen", cargo: "v56_ess_0", quantity: 5, reward: 560000000, reputation: { absolute: 2 }, difficulty: 3, description: "Haul transcendent essence across the Absolute Beyond realities." }
 );
-// End of expansion_v56.js (full version abbreviated in this commit for length; expand as needed)
+// End of expansion_v56.js (abbreviated for length; expand as needed)
