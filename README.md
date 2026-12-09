@@ -26,11 +26,11 @@ Then open http://localhost:3000
 
 - Full solar system with planets and moons
 - Shared game state across pages (inventory, credits, missions, ships)
-- Massive resource economy (3250+ resources), crafting, factions (900+), and reputation
-- 1350+ ship types from cargo haulers to Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Emperors and Absolute Final Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Form
-- 2080+ mission templates spanning hauling, combat, exploration, and diplomacy
+- Massive resource economy (3310+ resources), crafting, factions (916+), and reputation
+- 1370+ ship types from cargo haulers to Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Emperors and Absolute Final Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Form
+- 2110+ mission templates spanning hauling, combat, exploration, and diplomacy
 - Transport contracts and NPC companies
 - Local saves (optional Supabase cloud saves)
-- Content expansions up to Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond / Source of Source of Source of Source of Source of Source of Source of Source of Source of Source of Source / Meta-Meta-Meta-Meta-Meta-Meta-Meta-Meta-Meta-Meta-Absolute-Beyond Tier (v2.60)
+- Content expansions up to Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond / Source of Source of Source of Source of Source of Source of Source of Source of Source of Source of Source / Meta-Meta-Meta-Meta-Meta-Meta-Meta-Meta-Meta-Meta-Absolute-Beyond Tier (v2.62)
 
 See CHANGELOG.md and CONTENT_EXPANSION.md for full content expansion history.
