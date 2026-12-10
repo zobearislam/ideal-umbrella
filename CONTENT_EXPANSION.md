@@ -2,13 +2,19 @@
 
 This file tracks major content additions. See CHANGELOG.md for the full version history.
 
-## Current status (v2.62+)
+## Current status (v2.72+)
 
-- Resources: 3310+
-- Ship types: 1370+
-- Factions: 916+
-- Mission templates: 2110+
+- Resources: 3610+
+- Ship types: 1470+
+- Factions: 996+
+- Mission templates: 2260+
 - Star systems: expanded network in js/core/universe.js
+
+## v2.63–v2.72 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
+- Added expansion_v63.js through expansion_v72.js
+- 300 new Absolute Beyond... Essences, 100 Arks, 80 Orders, and 150 contracts
+- Content reaches even higher absolute-beyond-beyond... / source-of-source... / meta-absolute-beyond tiers with more layers (up to 26+ Beyonds)
+- Loaded on Simulator, Mission Board, and Transport pages
 
 ## v2.61–v2.62 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
 - Added expansion_v61.js and expansion_v62.js
@@ -22,12 +28,5 @@ This file tracks major content additions. See CHANGELOG.md for the full version 
 - Content reaches even higher absolute-beyond-beyond... / source-of-source... / meta-absolute-beyond tiers
 - Loaded on Simulator, Mission Board, and Transport pages
 
-## v2.42–v2.55 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
-- Added expansion_v42.js through expansion_v55.js
-- Each adds 30 new Absolute Beyond... Essences, 10 Arks, 8 Orders, and 15 contracts
-- Content reaches absolute-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond / source-of-source-of-source-of-source-of-source-of-source-of-source-of-source-of-source-of-sources / meta-meta-meta-meta-meta-meta-meta-meta-meta-meta-absolute-beyond tier
-- Total resources now 3200+, ships 1340+, factions 890+, missions 2060+
-- Loaded on Simulator, Mission Board, and Transport pages
-
 ## Previous expansions
-See earlier sections and CHANGELOG.md for v2.41 and below.
+See earlier sections and CHANGELOG.md for v2.55 and below.
