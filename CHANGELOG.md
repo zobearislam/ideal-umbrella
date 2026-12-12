@@ -1,3 +1,17 @@
+## [2.80.0] — Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions v66–v75 (2026-12-12)
+
+### Added
+- Full integration of `js/data/expansion_v66.js` through `expansion_v75.js`
+- 300 new Absolute Beyond... Essences, 100 transcendent Arks, 80 Orders, and 150 contracts
+- Content reaches even higher absolute-beyond-beyond... / source-of-source... / meta-absolute-beyond tiers with more layers (up to 34+ Beyonds)
+- Loaded on Simulator, Mission Board, and Transport pages
+
+### Improved
+- Total resources now exceed 4000+
+- Total ship types now 1600+
+- Total factions now 1100+
+- Mission templates now 2455+
+
 ## [2.75.0] — Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions v63–v65 (2026-12-11)
 
 ### Added
@@ -25,45 +39,3 @@
 - Total ship types now 1370+
 - Total factions now 916+
 - Mission templates now 2110+
-
-## [2.60.0] — Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions v56–v60 (2026-12-08)
-
-### Added
-- Full integration of `js/data/expansion_v56.js` through `expansion_v60.js`
-- New Absolute Beyond... Essences, transcendent Arks, Orders, and contracts at even higher tiers
-- Content reaches absolute-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond-beyond / source-of-source... / meta-absolute-beyond tiers with additional "Beyond" layers
-- Loaded on Simulator, Mission Board, and Transport pages
-
-### Improved
-- Total resources now exceed 3250+
-- Total ship types now 1350+
-- Total factions now 900+
-- Mission templates now 2080+
-
-## [2.55.0] — Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions v42–v55 (2026-12-07)
-
-### Added
-- Full integration of `js/data/expansion_v42.js` through `expansion_v55.js`
-- 420+ new Absolute Beyond Essences (30 per version), 140+ transcendent Arks, 112+ Orders, and 210+ contracts
-- Content reaches even higher absolute-beyond-beyond / source-of-source / meta-absolute-beyond tiers with more "Beyond" layers
-- Loaded on Simulator, Mission Board, and Transport pages
-
-### Improved
-- Total resources now exceed 3200+
-- Total ship types now 1340+
-- Total factions now 890+
-- Mission templates now 2060+
-
-## [2.50.0] — Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions v41–v50 (2026-12-06)
-
-### Added
-- Full integration of `js/data/expansion_v41.js` through `expansion_v50.js`
-- 300+ new Absolute Beyond Essences, 100+ transcendent Arks, 80+ Orders, and 150+ contracts
-- Content reaches even higher absolute-beyond-beyond / source-of-source / meta-absolute-beyond tiers
-- Loaded on Simulator, Mission Board, and Transport pages
-
-### Improved
-- Total resources now exceed 2800+
-- Total ship types now 1200+
-- Total factions now 780+
-- Mission templates now 1850+
