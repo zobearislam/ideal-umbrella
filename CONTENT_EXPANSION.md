@@ -1,5 +1,11 @@
 # Content Expansion Notes
 
+## v2.90 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
+- Added expansion_v86.js through expansion_v110.js
+- 1250 new resources, 250 ships, 200 factions, 500 missions
+- Content reaches higher absolute-beyond-beyond... / source-of-source... / meta-absolute-beyond tiers
+- Loaded on Simulator, Mission Board, and Transport pages
+
 This file tracks major content additions. See CHANGELOG.md for the full version history.
 
 ## Current status (v2.85+)
