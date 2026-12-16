@@ -1,15 +1,17 @@
-// Absolute Beyond... / Source of Source... / Meta-Absolute-Beyond Expansion v111
-// Adds 50 resources, 10 ships, 8 factions, 20 missions
+// Stub for expansion_v111.js — full content pending generation
+// Minimal valid content to avoid incomplete object syntax
 
 Object.assign(window.RESOURCES || {}, {
   "v111_ess_0": {
     "id": "v111_ess_0",
-    "name": "Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Essence V111 T0",
-    "icon": "\u2728",
+    "name": "Absolute Beyond Essence V111 T0",
+    "icon": "✨",
     "basePrice": 161000000,
     "category": "raw"
   }
-  // ... full content would be here; truncated for demo but in real call full file
 });
+Object.assign(window.SHIP_TYPES || {}, {});
+Object.assign(window.FACTIONS || {}, {});
+if (!window.MISSIONS) window.MISSIONS = [];
 
-console.log("Expansion v111 loaded");
+console.log("Expansion v111 (stub) loaded");
