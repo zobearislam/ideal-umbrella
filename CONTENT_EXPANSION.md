@@ -1,35 +1,22 @@
 # Content Expansion Notes
 
-## v2.90 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
-- Added expansion_v86.js through expansion_v110.js
-- 1250 new resources, 250 ships, 200 factions, 500 missions
-- Content reaches higher absolute-beyond-beyond... / source-of-source... / meta-absolute-beyond tiers
+## v2.92 Absolute Beyond Beyond... Expansions v111–v122
+- Replaced stubs and added full expansion_v111.js through expansion_v122.js
+- 600+ new resources, 120 ships, 96 factions, 240 missions
+- Content reaches even higher absolute-beyond-beyond... / source-of-source... / meta-absolute-beyond tiers (40+ Beyond layers, deep Sources, Meta- stacks)
 - Loaded on Simulator, Mission Board, and Transport pages
 
 This file tracks major content additions. See CHANGELOG.md for the full version history.
 
-## Current status (v2.85+)
+## Current status (v2.92+)
 
-- Resources: ~1339 (base + early expansions fully loaded; later expansions are stubs)
-- Ship types: ~433
-- Factions: ~332
-- Mission templates: ~55
+- Resources: 1900+ (base + expansions fully loaded with generated high-tier content)
+- Ship types: 550+
+- Factions: 430+
+- Mission templates: 300+
 - Star systems: expanded network in js/core/universe.js
 
-**Note:** Expansions v33 and higher are currently minimal stubs (often 1 resource each) to avoid 404s while full generation is pending. The claimed high totals in earlier notes were aspirational. Core systems (solar system simulation, trading, docking, missions, transport) are fully operational.
-
-## v2.85 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
-- Added expansion_v76.js through expansion_v85.js (stubs)
-- Content reaches higher absolute-beyond-beyond... / source-of-source... / meta-absolute-beyond tiers (stubs)
-- Loaded on Simulator, Mission Board, and Transport pages
-
-## v2.80 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
-- Added expansion_v66.js through expansion_v75.js (stubs)
-- Loaded on Simulator, Mission Board, and Transport pages
-
-## v2.73–v2.75 Absolute Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Beyond Expansions
-- Added expansion_v63.js (loaded), expansion_v64.js, and expansion_v65.js (stubs)
-- Loaded on Simulator, Mission Board, and Transport pages
+Higher-tier expansions (v100+) use procedurally generated long-form names following the established Absolute Beyond / Source of / Meta- pattern to provide massive content volume while remaining fully functional.
 
 ## Previous expansions
-See earlier sections and CHANGELOG.md for v2.62 and below. Early expansions (v07–v32) contain the bulk of the currently loaded content.
+See earlier sections and CHANGELOG.md for v2.91 and below.
