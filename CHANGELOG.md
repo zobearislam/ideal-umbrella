@@ -1,3 +1,18 @@
+## [2.94.0] — Absolute Beyond Beyond... Expansions v116–v145 (2026-12-20)
+
+### Added
+- Full content for `expansion_v116.js` through `expansion_v145.js` (30 new files)
+- ~1500 new Absolute Beyond... Essences / Shards / Cores / Crystals, 300 transcendent ships, 240 Orders/Collectives, and 600 contracts
+- Content reaches even higher absolute-beyond-beyond... / source-of-source... / meta-absolute-beyond tiers with deeper layers (60+ Beyonds, extensive Source of and Meta- stacks)
+- Loaded on Simulator, Mission Board, and Transport pages
+
+### Improved
+- Total resources now exceed 4500+
+- Total ship types now 1050+
+- Total factions now 840+
+- Mission templates now 1300+
+
+
 ## [2.93.0] — Absolute Beyond Beyond... Expansions v114–v133 (2026-12-18)
 
 ### Added
